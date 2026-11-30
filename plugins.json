@@ -2,12 +2,12 @@
   "name": "awesome-frontieragent",
   "url": "https://github.com/ZeroPointRepo/awesome-frontieragent",
   "source": "https://github.com/ZeroPointRepo/awesome-frontieragent",
-  "updated": "2026-11-23",
-  "count": 7,
+  "updated": "2026-11-30",
+  "count": 8,
   "coverage": {
     "_note": "What this run actually looked at. `listed` plus every other field equals `candidates`: a candidate the run did not reach is reported here rather than omitted, because a cap that is not published reads as if everything was checked.",
-    "candidates": 3,
-    "listed": 3,
+    "candidates": 4,
+    "listed": 4,
     "curated": 4,
     "dropped_no_install_command": 0,
     "dropped_unreadable": 0,
@@ -39,7 +39,7 @@
       "description": {
         "en": "The runtime, the terminal client, and the evaluation suite"
       },
-      "stars": 5446,
+      "stars": 5454,
       "install": "",
       "added": "2026-08-31",
       "screenshots": [
@@ -57,7 +57,7 @@
       "description": {
         "en": "Reproduce the deep-research benchmark numbers"
       },
-      "stars": 464,
+      "stars": 465,
       "install": "",
       "added": "2026-08-31",
       "screenshots": [
@@ -80,6 +80,23 @@
         "https://raw.githubusercontent.com/yangshun2005/FrontierAgent-cn/HEAD/assets/apodex_logo.jpeg",
         "https://raw.githubusercontent.com/yangshun2005/FrontierAgent-cn/HEAD/assets/apodex1.1_bench.png",
         "https://raw.githubusercontent.com/yangshun2005/FrontierAgent-cn/HEAD/assets/agent_team.png"
+      ]
+    },
+    {
+      "name": "FrontierAgent",
+      "owner": "chenyuqing",
+      "url": "https://github.com/chenyuqing/FrontierAgent",
+      "category": "unsorted",
+      "description": {
+        "en": "Community FrontierAgent: native Android, iOS and macOS clients, on-device Codex CLI, evidence-based research and reports."
+      },
+      "stars": 0,
+      "install": "",
+      "added": "2026-11-30",
+      "screenshots": [
+        "https://raw.githubusercontent.com/chenyuqing/FrontierAgent/HEAD/docs/mobile/screenshots/android-0.5.0.png",
+        "https://raw.githubusercontent.com/chenyuqing/FrontierAgent/HEAD/iosapp/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+        "https://raw.githubusercontent.com/chenyuqing/FrontierAgent/HEAD/docs/mobile/screenshots/ios-retry-0.2.2.png"
       ]
     },
     {
