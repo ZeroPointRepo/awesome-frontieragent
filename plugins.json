@@ -2,12 +2,12 @@
   "name": "awesome-frontieragent",
   "url": "https://github.com/ZeroPointRepo/awesome-frontieragent",
   "source": "https://github.com/ZeroPointRepo/awesome-frontieragent",
-  "updated": "2026-11-30",
-  "count": 8,
+  "updated": "2026-12-07",
+  "count": 9,
   "coverage": {
     "_note": "What this run actually looked at. `listed` plus every other field equals `candidates`: a candidate the run did not reach is reported here rather than omitted, because a cap that is not published reads as if everything was checked.",
-    "candidates": 4,
-    "listed": 4,
+    "candidates": 5,
+    "listed": 5,
     "curated": 4,
     "dropped_no_install_command": 0,
     "dropped_unreadable": 0,
@@ -39,7 +39,7 @@
       "description": {
         "en": "The runtime, the terminal client, and the evaluation suite"
       },
-      "stars": 5454,
+      "stars": 5457,
       "install": "",
       "added": "2026-08-31",
       "screenshots": [
@@ -57,7 +57,7 @@
       "description": {
         "en": "Reproduce the deep-research benchmark numbers"
       },
-      "stars": 465,
+      "stars": 464,
       "install": "",
       "added": "2026-08-31",
       "screenshots": [
@@ -140,6 +140,18 @@
         "https://raw.githubusercontent.com/szzjayson25-hub/FrontierAgent-Apodex-Local/HEAD/docs/assets/apodex-knowledge-graph.png",
         "https://raw.githubusercontent.com/szzjayson25-hub/FrontierAgent-Apodex-Local/HEAD/assets/apodex1.1_bench.png"
       ]
+    },
+    {
+      "name": "frontier-agent-vscode",
+      "owner": "VikasPatel22",
+      "url": "https://github.com/VikasPatel22/frontier-agent-vscode",
+      "category": "unsorted",
+      "description": {
+        "en": "VS Code autonomous coding agent extension powered by FrontierAgent, frontierharness, loopcircuit, groundanchor, and searchharnes — BYOK, native diffs, diagnostics, and modular skills."
+      },
+      "stars": 0,
+      "install": "",
+      "added": "2026-12-07"
     },
     {
       "name": "youtube-transcripts",
